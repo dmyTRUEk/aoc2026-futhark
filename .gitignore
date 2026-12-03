@@ -1,0 +1,9 @@
+# ignore files without ext:
+# ignore all
+*
+# dont ignore files with dot
+!*.*
+# dont ignore directories
+!*/
+day*.input
+*.c
