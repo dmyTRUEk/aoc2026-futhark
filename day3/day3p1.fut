@@ -1,4 +1,5 @@
 -- day3 part1
+-- how to run: futhark c day3p1.fut && time python3 -c 'import sys; print(list(map(list, sys.stdin.buffer.read().splitlines())))' < day3.input | ./day3p1
 
 
 def solve [n] (m: [n][n]u8) : i32 =
