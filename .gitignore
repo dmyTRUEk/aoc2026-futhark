@@ -5,5 +5,5 @@
 !*.*
 # dont ignore directories
 !*/
-day*.input
+*input*
 *.c
