@@ -5,5 +5,9 @@
 !*.*
 # dont ignore directories
 !*/
+
+/.direnv
 *input*
 *.c
+*.kernels.ispc
+*.o
